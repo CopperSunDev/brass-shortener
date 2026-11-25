@@ -1374,6 +1374,11 @@
     "slug": "set-up-brass-seo-in-2-minutes",
     "url": "https://brass-seo.com/blog/set-up-brass-seo-in-2-minutes"
   },
+  "1br9": {
+    "project": "brass-seo",
+    "slug": "is-chatgpt-good-for-seo",
+    "url": "https://brass-seo.com/blog/is-chatgpt-good-for-seo"
+  },
   "1bri": {
     "project": "brasstranscripts",
     "slug": "page-audio-naar-tekst",
@@ -2413,6 +2418,11 @@
     "project": "copper-keto",
     "slug": "best-keto-sweetener",
     "url": "https://coppersuncompanion.com/blog/best-keto-sweetener"
+  },
+  "1l63": {
+    "project": "copper-keto",
+    "slug": "keto-cheat-day",
+    "url": "https://coppersuncompanion.com/blog/keto-cheat-day"
   },
   "1l6c": {
     "project": "brasstranscripts",
@@ -4878,6 +4888,11 @@
     "project": "nordic",
     "slug": "nordic-soup-recipes",
     "url": "https://coppersuncompanion.com/blog/nordic-soup-recipes"
+  },
+  "ak2t": {
+    "project": "brass-seo",
+    "slug": "seo-for-beginners-do-it-yourself",
+    "url": "https://brass-seo.com/blog/seo-for-beginners-do-it-yourself"
   },
   "as9o": {
     "project": "mind",
@@ -7829,6 +7844,11 @@
     "slug": "nordic-diet-for-vegetarians",
     "url": "https://coppersuncompanion.com/blog/nordic-diet-for-vegetarians"
   },
+  "ziqj": {
+    "project": "coppersun-brass",
+    "slug": "page-affiliates",
+    "url": "https://coppersun.dev/affiliates"
+  },
   "zjhz": {
     "project": "coppersun-brass",
     "slug": "page-context-engineering-ai-coding-assistants",
@@ -7883,20 +7903,5 @@
     "project": "coppersun-brass",
     "slug": "owasp-agentic-top-10-python-developers",
     "url": "https://coppersun.dev/blog/owasp-agentic-top-10-python-developers"
-  },
-  "ziqj": {
-    "project": "coppersun-brass",
-    "slug": "page-affiliates",
-    "url": "https://coppersun.dev/affiliates"
-  },
-  "1br9": {
-    "project": "brass-seo",
-    "slug": "is-chatgpt-good-for-seo",
-    "url": "https://brass-seo.com/blog/is-chatgpt-good-for-seo"
-  },
-  "ak2t": {
-    "project": "brass-seo",
-    "slug": "seo-for-beginners-do-it-yourself",
-    "url": "https://brass-seo.com/blog/seo-for-beginners-do-it-yourself"
   }
 }
