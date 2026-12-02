@@ -1,4 +1,9 @@
 {
+  "social": {
+    "project": "brasstranscripts",
+    "slug": "home",
+    "url": "https://brasstranscripts.com"
+  },
   "1018": {
     "project": "coppersun-brass",
     "slug": "sast-finding-overload",
