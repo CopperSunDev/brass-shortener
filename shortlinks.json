@@ -7943,5 +7943,15 @@
     "project": "coppersun-brass",
     "slug": "owasp-agentic-top-10-python-developers",
     "url": "https://coppersun.dev/blog/owasp-agentic-top-10-python-developers"
+  },
+  "1nvq": {
+    "project": "brasstranscripts",
+    "slug": "how-people-used-ai-transcription-2026",
+    "url": "https://brasstranscripts.com/blog/how-people-used-ai-transcription-2026"
+  },
+  "w0xb": {
+    "project": "brasstranscripts",
+    "slug": "page-research-state-of-transcription",
+    "url": "https://brasstranscripts.com/research/state-of-transcription"
   }
 }
