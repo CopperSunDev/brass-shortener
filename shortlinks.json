@@ -2739,6 +2739,11 @@
     "slug": "ai-transcription-demand-by-language-2026-usage-data",
     "url": "https://brasstranscripts.com/blog/ai-transcription-demand-by-language-2026-usage-data"
   },
+  "1nvq": {
+    "project": "brasstranscripts",
+    "slug": "how-people-used-ai-transcription-2026",
+    "url": "https://brasstranscripts.com/blog/how-people-used-ai-transcription-2026"
+  },
   "1nwf": {
     "project": "brass-seo",
     "slug": "crux-vs-lighthouse-ranking-score",
@@ -5549,6 +5554,11 @@
     "slug": "prompt-executive-business-sales-call-objection-extractor",
     "url": "https://github.com/CopperSunDev/brasstranscripts-ai-prompts/blob/main/prompts/markdown/executive-business/sales-call-objection-extractor.md"
   },
+  "foci": {
+    "project": "mind",
+    "slug": "mind-berry-oat-breakfast-bars",
+    "url": "https://coppersuncompanion.com/blog/mind-berry-oat-breakfast-bars"
+  },
   "fpek": {
     "project": "nordic",
     "slug": "nordic-instant-pot-pork-root-vegetables",
@@ -7459,6 +7469,11 @@
     "slug": "ai-campaign-concepting",
     "url": "https://coppersun.io/blog/ai-campaign-concepting"
   },
+  "w0xb": {
+    "project": "brasstranscripts",
+    "slug": "page-research-state-of-transcription",
+    "url": "https://brasstranscripts.com/research/state-of-transcription"
+  },
   "w3fz": {
     "project": "brasstranscripts",
     "slug": "prompt-executive-business-meeting-roi-calculator",
@@ -7943,15 +7958,5 @@
     "project": "coppersun-brass",
     "slug": "owasp-agentic-top-10-python-developers",
     "url": "https://coppersun.dev/blog/owasp-agentic-top-10-python-developers"
-  },
-  "1nvq": {
-    "project": "brasstranscripts",
-    "slug": "how-people-used-ai-transcription-2026",
-    "url": "https://brasstranscripts.com/blog/how-people-used-ai-transcription-2026"
-  },
-  "w0xb": {
-    "project": "brasstranscripts",
-    "slug": "page-research-state-of-transcription",
-    "url": "https://brasstranscripts.com/research/state-of-transcription"
   }
 }
